@@ -25,3 +25,11 @@ A: If you are unable to find suitable answer to your question or issue, please c
 > I have special requirements for my business needs. How can you help?
 
 A: In case of specific requirements related to product usage or any customizations, feel free to reach out to us at info@khika.com
+
+> How will I get billed?
+
+A: The offering has 1 month free trial (starting from day of Activating the subscription from SaaS portal). Post this 1 month, you will be billed as per the monthly rate shown at the time of purchase in Azure marketplace or AppSource. Microsoft handles this billing process for Khika and you will typically be charged against your billing details saved in your Azure account.
+
+> How do I cancel my subscription?
+
+A: You can cancel at any time by going to the Azure account (in case of marketplace purchase) SaaS subscriptions page or (in case of purchase from AppSource) Admin center to cancel an active subscription. We will be obliged if you can let us know any particular reason of cancellation prior to cancelling it - so that we can find ways to solve those problems and serve you better. Your feedback is very important for us. 
