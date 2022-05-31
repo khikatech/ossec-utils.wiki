@@ -11,6 +11,11 @@ A: No, for Agent to collect all required configurations, it must be installed as
 
 A: The agent needs to be installed on the device which needs to be audited. If you wish to get your laptop or work machine audited, you can install agent on the same. Typically you would want to audit a server that has audit requirements - so choose installation target according to auditing needs.
 
+> How do I uninstall the agent?
+
+A: Please refer [this](https://github.com/khikatech/ossec-utils/wiki/How-it-works#uninstallation) section
+
+
 # Support
 > I have a question that is not answered anywhere on this wiki. How can I get help?
 
