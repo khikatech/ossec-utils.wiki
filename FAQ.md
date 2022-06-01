@@ -15,6 +15,10 @@ A: The agent needs to be installed on the device which needs to be audited. If y
 
 A: The OSSEC agent only runs in read-only mode for all operating system configurations and service level configurations required strictly for auditing needs. There is no change made to any operating system settings or configurations by this agent. You can rest assured that none of your sensitive data or credentials or personal information will be shared outside of the device. If you are still in doubt, feel free to contact us at info@khika.com
 
+> Is there any impact on the device performance due to the OSSEC Agent?
+
+A: No, the OSSEC Agent is tested for such impact and it has negligible memory and cpu footprint. Typically memory usage should be less than 10M and CPU usage below 1 percent.
+
 > How do I uninstall the agent?
 
 A: Please refer [this](https://github.com/khikatech/ossec-utils/wiki/How-it-works#uninstallation) section
